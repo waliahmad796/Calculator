@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+  <head>
+    <title>calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <body>
+      <div class="calculator">
+        <div class="input">
+          <input type="text" placeholder="0" id="input" />
+        </div>
+
+        <div class="buttons">
+          <div class="div1">
+            <button onclick="Operation('.')">.</button>
+            <button onclick="Operation('/')">/</button>
+            <button onclick="Operation('%')">%</button>
+            <button onclick="Operation('*')">*</button>
+          </div>
+
+          <div class="div2">
+            <button onclick="number(7)">7</button>
+            <button onclick="number(8)">8</button>
+            <button onclick="number(9)">9</button>
+            <button onclick="Operation('-')">-</button>
+          </div>
+
+          <div class="div3">
+            <button onclick="number(4)">4</button>
+            <button onclick="number(5)">5</button>
+            <button onclick="number(6)">6</button>
+            <button onclick="Operation('+')">+</button>
+          </div>
+          <div class="div4">
+            <button onclick="number(1)">1</button>
+            <button onclick="number(2)">2</button>
+            <button onclick="number(3)">3</button>
+            <button onclick="clearInput()">c</button>
+          </div>
+          <div class="div5">
+            <button class="btn0" onclick="number('0')">0</button>
+            <button onclick="calculate()" class="btn5">=</button>
+          </div>
+        </div>
+      </div>
+    </body>
+    <script src="main.js"></script>
+  </head>
+</html>
